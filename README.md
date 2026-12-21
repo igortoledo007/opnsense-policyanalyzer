@@ -120,7 +120,17 @@ Full UFS guide (fixes, risks, the pool in a file, the LAN alternative, commands)
 
 The plugin uses the build system of the official `opnsense/plugins` tree.
 
-**As a package (recommended)**, on a FreeBSD/OPNsense build host:
+**Pre-built package**, on the firewall as root (OPNsense 26.7, amd64), one line:
+
+```sh
+fetch -o - https://raw.githubusercontent.com/igortoledo007/opnsense-policyanalyzer/main/install.sh | sh
+```
+
+[install.sh](install.sh) downloads the package from the releases page, checks it against the checksum written in the
+script and installs it. The same line ending in `| sh -s -- --remove` removes it. This is a pre-release, meant for test firewalls; before removing, see [Uninstall](#uninstall). The package is not signed and
+is not an official OPNsense package.
+
+**Building the package yourself**, on a FreeBSD/OPNsense build host:
 
 ```sh
 git clone https://github.com/opnsense/plugins.git
