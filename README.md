@@ -1,5 +1,7 @@
 # OPNsense Policy Analyzer (Max Cyber IA)
 
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=igortoledo007_opnsense-policyanalyzer&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=igortoledo007_opnsense-policyanalyzer)
+
 Read-only analysis of the OPNsense firewall policy, with optional AI explanations, incident and anomaly detection,
 exposure and vulnerability checks, device inventory, scheduled reports and an optional automatic quarantine.
 
